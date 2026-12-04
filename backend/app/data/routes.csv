@@ -1,0 +1,601 @@
+route_id,origin,destination,distance_nm,transit_days,transshipments,route_type,base_freight_usd
+R001,Chennai,Rotterdam,8650,24,1,Standard,1850.0
+R002,Chennai,Rotterdam,9100,27,2,Alternative,1720.0
+R003,Chennai,Rotterdam,8950,26,1,Alternative,1780.0
+R004,Chennai,Hamburg,8800,25,1,Standard,1900.0
+R005,Mumbai,Hamburg,7940,22,1,Standard,1800.0
+R006,Mumbai,Hamburg,8350,25,2,Alternative,1680.0
+R007,Mumbai,Rotterdam,7600,21,1,Standard,1750.0
+R008,Mumbai,Rotterdam,8050,24,2,Alternative,1640.0
+R009,Singapore,Rotterdam,8400,23,1,Standard,1600.0
+R010,Singapore,Hamburg,8600,24,1,Standard,1650.0
+R011,Cape Town,Durban,990,9,2,Alternative,1849.89
+R012,Shanghai,Felixstowe,5610,23,2,Alternative,1797.8
+R013,Barcelona,Valencia,390,5,1,Alternative,1404.11
+R014,London,Seattle,5340,18,2,Alternative,2155.87
+R015,Piraeus,Vancouver,6510,21,2,Alternative,2361.12
+R016,Istanbul,Rotterdam,1520,5,1,Standard,1342.37
+R017,London,Kochi,5290,22,2,Alternative,1794.19
+R018,Seattle,Hong Kong,6740,23,1,Alternative,2113.12
+R019,Durban,Le Havre,6660,21,1,Alternative,1959.64
+R020,Busan,Hong Kong,1590,7,2,Alternative,1412.24
+R021,Melbourne,Antwerp,10620,35,1,Alternative,2598.15
+R022,Shanghai,Mumbai,3640,16,3,Alternative,1747.56
+R023,Jeddah,Valencia,2970,10,1,Standard,1666.76
+R024,Suez,Melbourne,8630,27,2,Alternative,2373.04
+R025,Bangkok,Singapore,1000,12,3,Alternative,1912.74
+R026,Kolkata,Mumbai,1330,10,2,Alternative,1487.86
+R027,Dubai,Visakhapatnam,1950,10,2,Alternative,1682.53
+R028,Kuala Lumpur,Hong Kong,1860,7,1,Standard,1620.96
+R029,Santos,Port Klang,11200,32,1,Alternative,2785.71
+R030,Visakhapatnam,Santos,11170,39,3,Alternative,3011.04
+R031,Los Angeles,Rotterdam,5900,19,1,Alternative,1827.66
+R032,Jeddah,Hong Kong,6000,19,2,Alternative,2231.7
+R033,Jeddah,Kuala Lumpur,4820,13,0,Standard,1876.91
+R034,Santos,Los Angeles,6560,23,2,Alternative,2288.58
+R035,Vancouver,Kolkata,7250,22,0,Standard,2091.73
+R036,Barcelona,Kuala Lumpur,7360,22,1,Standard,2134.62
+R037,Kochi,New York,8870,26,1,Alternative,2397.68
+R038,Bangkok,Barcelona,7260,23,1,Standard,2042.49
+R039,Suez,Antwerp,2530,11,3,Alternative,1908.9
+R040,Vancouver,Antwerp,5050,18,1,Alternative,1883.26
+R041,Seattle,Genoa,6080,20,1,Standard,1914.56
+R042,Rotterdam,Valencia,1040,6,1,Alternative,1362.64
+R043,London,Cape Town,6450,24,2,Alternative,1957.24
+R044,Hong Kong,Mumbai,3060,9,0,Standard,1398.77
+R045,Valencia,Bangkok,7710,31,3,Alternative,2286.24
+R046,Mumbai,Sydney,6790,22,1,Standard,1859.35
+R047,Antwerp,Rotterdam,190,2,1,Alternative,1453.72
+R048,Kuala Lumpur,Singapore,280,3,1,Standard,1430.19
+R049,Kolkata,Suez,3690,15,2,Alternative,1750.52
+R050,Hamburg,Kolkata,5680,19,1,Standard,1950.76
+R051,Antwerp,Hamburg,450,8,3,Alternative,1479.2
+R052,New York,Le Havre,4140,19,2,Alternative,1786.05
+R053,Cape Town,Los Angeles,10870,33,1,Standard,2540.29
+R054,Antwerp,Jeddah,3000,12,2,Alternative,1835.11
+R055,Port Klang,Durban,6300,22,1,Alternative,1750.77
+R056,Istanbul,Singapore,5520,18,1,Standard,2022.41
+R057,Chennai,Melbourne,6300,21,1,Alternative,1759.25
+R058,Kolkata,Le Havre,5380,18,2,Alternative,1973.03
+R059,Seattle,Sydney,9280,33,2,Alternative,2637.72
+R060,Melbourne,Los Angeles,9810,29,1,Standard,2335.25
+R061,Cape Town,Istanbul,5990,23,1,Standard,1880.94
+R062,Hamburg,Genoa,780,6,1,Alternative,1435.43
+R063,Melbourne,Port Klang,4490,17,1,Standard,2046.84
+R064,Piraeus,Colombo,4360,16,1,Alternative,1745.48
+R065,Vancouver,Cape Town,11890,37,1,Alternative,2027.54
+R066,Rotterdam,Shanghai,5700,20,2,Alternative,2247.55
+R067,Shanghai,Chennai,3550,13,1,Alternative,1611.31
+R068,Kuala Lumpur,Mumbai,2590,14,3,Alternative,1817.54
+R069,Seattle,London,5310,19,1,Alternative,1736.66
+R070,Jakarta,Cape Town,7030,23,1,Alternative,2114.99
+R071,Seattle,Kochi,8860,30,0,Standard,2020.11
+R072,Cape Town,Genoa,6710,26,1,Standard,2280.8
+R073,Felixstowe,Santos,7040,24,1,Standard,1979.13
+R074,Shanghai,Los Angeles,7750,28,2,Alternative,1939.8
+R075,Mumbai,Shanghai,3310,10,1,Standard,1600.52
+R076,Antwerp,Shanghai,6490,21,1,Alternative,1928.63
+R077,Antwerp,Valencia,1000,4,1,Standard,1649.47
+R078,Kochi,Rotterdam,5010,23,2,Alternative,1900.08
+R079,Suez,Seattle,7610,23,2,Alternative,2318.55
+R080,Hamburg,Antwerp,460,8,2,Alternative,1523.02
+R081,Valencia,New York,3910,18,2,Alternative,1994.17
+R082,Kochi,Jakarta,2550,14,3,Alternative,1924.74
+R083,Jakarta,Kolkata,2420,10,1,Alternative,1700.09
+R084,Istanbul,Bangkok,5050,19,1,Standard,2028.17
+R085,Le Havre,Suez,2420,14,2,Alternative,1718.71
+R086,Singapore,Le Havre,8000,28,2,Alternative,2497.23
+R087,Auckland,Singapore,6050,20,1,Standard,1873.93
+R088,Shanghai,Bangkok,1920,9,1,Standard,1321.41
+R089,Genoa,Le Havre,730,6,2,Alternative,1652.33
+R090,Los Angeles,Sydney,7690,22,0,Standard,2085.3
+R091,Manila,New York,8730,36,3,Alternative,2572.78
+R092,Valencia,Singapore,8010,29,2,Alternative,2295.51
+R093,Cape Town,Jeddah,5000,18,2,Alternative,2105.85
+R094,Shanghai,Colombo,3320,11,1,Standard,1921.45
+R095,Piraeus,Visakhapatnam,4230,17,1,Standard,1469.28
+R096,Sydney,Jakarta,3570,12,1,Standard,1903.52
+R097,Melbourne,Genoa,11440,38,0,Alternative,2191.66
+R098,Kochi,Chennai,520,2,0,Alternative,1304.37
+R099,Shanghai,Visakhapatnam,2700,11,1,Standard,1414.92
+R100,Dubai,Jeddah,1290,5,0,Standard,1339.47
+R101,Visakhapatnam,Seattle,8360,27,2,Alternative,2045.9
+R102,Vancouver,Tokyo,4900,23,3,Alternative,2179.72
+R103,Cape Town,Kolkata,6540,28,2,Alternative,1830.92
+R104,Santos,Manila,13300,38,1,Alternative,2738.75
+R105,Busan,Istanbul,6180,23,2,Alternative,2080.87
+R106,Tokyo,Hamburg,5660,21,2,Alternative,2088.19
+R107,Santos,Tokyo,12780,43,2,Alternative,2432.36
+R108,Tokyo,Felixstowe,6930,23,2,Alternative,2192.1
+R109,Jeddah,Cape Town,5000,14,0,Standard,1953.42
+R110,Chennai,Suez,3370,17,3,Alternative,2220.62
+R111,Chennai,Kochi,430,6,2,Alternative,1563.61
+R112,Suez,Bangkok,4400,18,2,Alternative,2085.28
+R113,Colombo,Visakhapatnam,960,6,3,Alternative,1310.27
+R114,Felixstowe,Kuala Lumpur,6860,24,1,Standard,2202.2
+R115,Shanghai,Barcelona,7510,24,2,Alternative,2244.91
+R116,Seattle,Jakarta,10270,38,2,Alternative,2691.83
+R117,Tokyo,Valencia,6660,21,0,Standard,1536.96
+R118,New York,Tokyo,7080,22,0,Alternative,1669.12
+R119,Manila,Melbourne,4120,14,2,Alternative,1939.96
+R120,Chennai,Mumbai,870,5,1,Alternative,1441.04
+R121,Sydney,Genoa,10180,35,1,Alternative,2641.05
+R122,Singapore,Sydney,4700,17,2,Alternative,1764.16
+R123,Le Havre,Colombo,6290,20,2,Alternative,2054.23
+R124,Melbourne,Busan,6370,22,1,Alternative,1864.37
+R125,Hong Kong,Le Havre,6100,20,1,Standard,1765.99
+R126,Santos,Jeddah,7390,24,3,Alternative,2137.79
+R127,Vancouver,Le Havre,5290,18,1,Alternative,1998.18
+R128,Vancouver,Piraeus,7190,26,2,Alternative,2231.85
+R129,Rotterdam,Santos,6910,24,1,Alternative,2080.04
+R130,Seattle,Los Angeles,1160,7,1,Standard,1332.55
+R131,Piraeus,Istanbul,510,3,1,Standard,1199.05
+R132,New York,Jeddah,6520,24,1,Standard,1908.21
+R133,Kuala Lumpur,Colombo,1740,7,2,Alternative,1464.86
+R134,Hong Kong,Hamburg,5970,18,0,Standard,1843.47
+R135,Visakhapatnam,Antwerp,5730,20,1,Alternative,1655.21
+R136,Le Havre,Seattle,5080,20,2,Alternative,2159.1
+R137,Suez,Dubai,1470,9,2,Alternative,1742.12
+R138,Seattle,New York,2600,14,2,Alternative,2056.91
+R139,London,Hong Kong,6910,22,2,Alternative,2039.04
+R140,Istanbul,Kuala Lumpur,5990,17,1,Standard,1918.84
+R141,Cape Town,Singapore,7100,21,0,Standard,1747.18
+R142,Felixstowe,Chennai,5410,18,1,Standard,2114.66
+R143,Sydney,Suez,9740,33,2,Alternative,2713.79
+R144,Colombo,Rotterdam,5590,24,3,Alternative,2020.17
+R145,Jeddah,Antwerp,3390,15,2,Alternative,1905.57
+R146,New York,Felixstowe,3650,11,1,Alternative,1836.99
+R147,Genoa,Rotterdam,770,5,1,Alternative,1629.38
+R148,Santos,Visakhapatnam,10860,35,1,Standard,2553.31
+R149,Colombo,Bangkok,1650,7,1,Alternative,1421.58
+R150,Hamburg,Cape Town,6080,22,1,Alternative,2364.02
+R151,Seattle,Mumbai,7760,26,2,Alternative,2026.63
+R152,Dubai,Kuala Lumpur,3770,14,1,Standard,1886.17
+R153,Vancouver,Manila,7760,25,1,Alternative,1786.89
+R154,Felixstowe,Bangkok,6370,21,0,Alternative,2052.13
+R155,Seattle,Hamburg,6120,21,1,Standard,1881.06
+R156,Jeddah,Barcelona,2960,11,1,Standard,1514.24
+R157,Los Angeles,Kochi,11490,45,3,Alternative,2720.95
+R158,Durban,London,6780,18,0,Standard,1845.49
+R159,Kuala Lumpur,Genoa,7660,28,1,Standard,2118.65
+R160,Seattle,Vancouver,190,7,2,Alternative,1487.93
+R161,Piraeus,Auckland,11560,31,0,Alternative,2365.59
+R162,Seattle,Colombo,9210,36,3,Alternative,2732.66
+R163,Hong Kong,Auckland,6050,20,1,Alternative,2100.53
+R164,Durban,Chennai,4940,17,1,Standard,1490.23
+R165,Suez,Visakhapatnam,4130,13,2,Alternative,1898.58
+R166,Antwerp,Vancouver,5320,20,1,Standard,1720.54
+R167,Piraeus,Mumbai,3880,11,0,Standard,1570.49
+R168,Shanghai,Sydney,5180,16,1,Alternative,2029.01
+R169,Shanghai,London,5670,17,2,Alternative,1815.41
+R170,Tokyo,Genoa,7050,22,1,Standard,2027.97
+R171,Durban,Barcelona,5300,21,2,Alternative,1952.81
+R172,New York,Chennai,8910,30,1,Standard,1908.3
+R173,Kuala Lumpur,Shanghai,2760,12,1,Standard,1828.2
+R174,Suez,Singapore,5910,22,2,Alternative,1991.15
+R175,Mumbai,Genoa,4610,13,0,Standard,1689.64
+R176,Kuala Lumpur,New York,10740,31,1,Alternative,2409.66
+R177,Chennai,Istanbul,4210,15,2,Alternative,1962.85
+R178,Auckland,Manila,5330,18,2,Alternative,1945.49
+R179,Jeddah,Seattle,8340,22,0,Standard,1817.0
+R180,Visakhapatnam,Manila,3140,14,2,Alternative,1706.18
+R181,Manila,Hong Kong,800,5,1,Alternative,1566.49
+R182,Sydney,Rotterdam,10730,33,0,Standard,2625.53
+R183,Los Angeles,Suez,8770,29,0,Standard,2215.55
+R184,Tokyo,Kolkata,3740,12,1,Standard,2029.7
+R185,Port Klang,Vancouver,9430,29,2,Alternative,2355.88
+R186,Colombo,Busan,4340,16,2,Alternative,1867.24
+R187,London,Le Havre,250,3,1,Standard,1313.27
+R188,Jeddah,Genoa,2560,8,1,Standard,1814.25
+R189,Visakhapatnam,Valencia,5470,19,0,Alternative,1597.35
+R190,Piraeus,Manila,7470,22,1,Standard,2128.11
+R191,Le Havre,Antwerp,430,2,0,Alternative,1307.3
+R192,Barcelona,Port Klang,7550,24,1,Standard,2217.38
+R193,Barcelona,Genoa,510,3,1,Standard,1327.84
+R194,Kochi,Santos,10360,28,0,Standard,2540.05
+R195,Los Angeles,Busan,6280,21,1,Standard,1891.29
+R196,Kolkata,Dubai,2540,12,2,Alternative,1953.9
+R197,London,Port Klang,6490,23,1,Standard,1773.9
+R198,Auckland,Kuala Lumpur,5760,21,2,Alternative,1780.68
+R199,Busan,Manila,1700,12,2,Alternative,1612.3
+R200,Genoa,Durban,5940,22,2,Alternative,2107.31
+R201,Genoa,Shanghai,6440,19,1,Alternative,1722.6
+R202,Rotterdam,Visakhapatnam,4900,14,1,Standard,1930.65
+R203,Durban,Port Klang,5300,22,2,Alternative,1980.88
+R204,Seattle,Santos,7900,28,1,Standard,2082.2
+R205,Genoa,Port Klang,6130,22,1,Standard,1860.64
+R206,Antwerp,Tokyo,6020,20,1,Standard,1892.75
+R207,Istanbul,Sydney,11450,37,0,Standard,2477.07
+R208,Tokyo,Durban,9760,35,1,Alternative,2424.35
+R209,Shanghai,Valencia,7690,25,1,Standard,2115.36
+R210,Colombo,Mumbai,1110,5,1,Alternative,1323.82
+R211,Bangkok,Rotterdam,6280,21,1,Alternative,1711.45
+R212,Sydney,Vancouver,9090,31,2,Alternative,2064.67
+R213,Visakhapatnam,Cape Town,5650,20,1,Alternative,2084.72
+R214,Singapore,Chennai,2020,8,1,Standard,1242.79
+R215,Durban,Genoa,5990,19,1,Standard,2215.37
+R216,Kolkata,Melbourne,5580,20,1,Standard,1806.26
+R217,Tokyo,Antwerp,6070,23,1,Standard,2082.29
+R218,Rotterdam,Bangkok,7120,23,1,Alternative,2103.56
+R219,Visakhapatnam,Rotterdam,5990,25,2,Alternative,1948.54
+R220,Visakhapatnam,Vancouver,8790,25,0,Standard,1981.39
+R221,Dubai,Shanghai,4800,15,2,Alternative,2109.07
+R222,Los Angeles,Visakhapatnam,9660,31,1,Standard,2283.25
+R223,Hong Kong,Felixstowe,6150,21,1,Alternative,2240.0
+R224,Valencia,Tokyo,8120,26,1,Alternative,2244.84
+R225,Sydney,Cape Town,8590,25,1,Standard,2282.05
+R226,Manila,London,7440,23,2,Alternative,2449.07
+R227,Felixstowe,Dubai,4000,20,3,Alternative,2289.46
+R228,Port Klang,Istanbul,6160,21,1,Standard,1880.92
+R229,Colombo,Melbourne,5820,20,1,Standard,2239.52
+R230,Kolkata,Barcelona,5330,20,3,Alternative,2082.97
+R231,London,Busan,6440,20,1,Standard,2176.79
+R232,Port Klang,Hamburg,6270,20,0,Alternative,1730.8
+R233,Barcelona,Visakhapatnam,6150,18,0,Alternative,1661.29
+R234,Los Angeles,Colombo,9730,35,2,Alternative,2730.87
+R235,Auckland,Suez,10070,33,1,Alternative,2629.37
+R236,Kuala Lumpur,Durban,5350,22,3,Alternative,2045.26
+R237,Seattle,Rotterdam,6130,20,1,Standard,1744.77
+R238,Barcelona,Bangkok,6050,19,2,Alternative,2162.68
+R239,Hong Kong,Melbourne,4940,17,1,Standard,2208.82
+R240,Jakarta,Tokyo,3800,13,2,Alternative,1648.98
+R241,Le Havre,Shanghai,6150,18,0,Standard,2036.49
+R242,Singapore,Santos,11310,37,2,Alternative,2867.71
+R243,Rotterdam,Felixstowe,280,5,2,Alternative,1372.82
+R244,Jeddah,Istanbul,1760,6,1,Standard,1289.22
+R245,New York,Antwerp,4180,12,1,Standard,1913.07
+R246,Piraeus,Antwerp,1430,7,1,Standard,1659.11
+R247,Jeddah,Santos,7640,26,1,Standard,1759.33
+R248,Melbourne,Kolkata,6320,19,1,Alternative,1878.06
+R249,Mumbai,Felixstowe,4790,17,1,Standard,2020.91
+R250,Genoa,New York,4990,14,0,Standard,1565.05
+R251,Sydney,Manila,4750,16,0,Alternative,1452.82
+R252,London,Colombo,5460,19,1,Alternative,1739.19
+R253,Suez,Hamburg,2310,8,1,Alternative,1522.24
+R254,Seattle,Port Klang,9610,30,1,Standard,2497.41
+R255,Manila,Los Angeles,8960,33,2,Alternative,2511.21
+R256,Jeddah,Tokyo,6840,23,1,Alternative,2151.85
+R257,Chennai,Shanghai,3580,11,0,Standard,1608.23
+R258,Colombo,Auckland,6870,20,1,Standard,1833.76
+R259,Kuala Lumpur,Piraeus,5460,22,2,Alternative,1958.72
+R260,Melbourne,Mumbai,6430,24,2,Alternative,2125.73
+R261,Genoa,Visakhapatnam,5580,19,1,Standard,2039.35
+R262,Kuala Lumpur,Rotterdam,7820,24,1,Standard,2367.15
+R263,Los Angeles,Valencia,6760,24,1,Alternative,2091.44
+R264,Auckland,Chennai,7120,19,0,Alternative,1883.1
+R265,Genoa,Los Angeles,7360,22,0,Standard,2136.09
+R266,Visakhapatnam,Hong Kong,2340,11,2,Alternative,1493.79
+R267,Los Angeles,Genoa,7370,25,1,Standard,2143.32
+R268,Port Klang,Antwerp,7830,22,1,Standard,2315.9
+R269,Tokyo,Hong Kong,1970,12,3,Alternative,2007.73
+R270,Santos,Cape Town,4740,13,0,Standard,1383.16
+R271,Kolkata,New York,8010,26,1,Alternative,2408.35
+R272,Vancouver,Chennai,9120,35,2,Alternative,2841.66
+R273,Genoa,Chennai,5050,16,0,Standard,2065.84
+R274,New York,Vancouver,2860,8,0,Standard,1570.84
+R275,Kuala Lumpur,Port Klang,150,3,1,Standard,1398.33
+R276,Busan,London,6470,22,1,Alternative,1779.84
+R277,Sydney,Hong Kong,5230,22,2,Alternative,1673.12
+R278,Bangkok,Melbourne,4800,16,0,Alternative,1846.73
+R279,Barcelona,Suez,2210,13,3,Alternative,1918.43
+R280,Dubai,Hong Kong,4080,11,0,Standard,1708.16
+R281,Rotterdam,Los Angeles,6780,22,0,Standard,1820.52
+R282,Colombo,Suez,4180,13,0,Alternative,1536.99
+R283,Tokyo,Rotterdam,6670,22,1,Alternative,2057.28
+R284,Hamburg,Jeddah,2830,9,1,Alternative,1760.98
+R285,Antwerp,Melbourne,10360,31,3,Alternative,3121.41
+R286,Mumbai,Istanbul,3670,11,1,Standard,1517.98
+R287,Istanbul,Piraeus,500,8,2,Alternative,1445.95
+R288,Barcelona,Piraeus,1340,8,1,Alternative,1261.73
+R289,Hamburg,Dubai,3390,19,3,Alternative,2133.46
+R290,Hamburg,Barcelona,1100,5,1,Standard,1629.94
+R291,New York,Port Klang,11300,40,2,Alternative,2743.74
+R292,Santos,Durban,5130,20,1,Standard,1946.23
+R293,Mumbai,Los Angeles,9590,27,1,Standard,2369.73
+R294,Bangkok,Tokyo,3500,16,3,Alternative,2119.24
+R295,Busan,Dubai,4600,14,0,Standard,1764.17
+R296,Auckland,Dubai,10450,33,2,Alternative,2527.28
+R297,Busan,Singapore,3280,12,1,Alternative,1377.25
+R298,London,Mumbai,4840,16,0,Alternative,1462.38
+R299,Chennai,Busan,3560,16,2,Alternative,1793.08
+R300,Seattle,Istanbul,6900,20,1,Standard,2191.95
+R301,Barcelona,Vancouver,6610,24,2,Alternative,2424.1
+R302,Seattle,Le Havre,5900,18,0,Standard,1523.25
+R303,Cape Town,Seattle,11760,31,0,Standard,2441.01
+R304,New York,Colombo,9750,28,1,Alternative,2593.41
+R305,Melbourne,Visakhapatnam,6830,25,2,Alternative,1903.26
+R306,Tokyo,Dubai,4970,17,1,Standard,2068.97
+R307,Jeddah,Le Havre,2920,12,2,Alternative,1560.08
+R308,Sydney,New York,12250,37,1,Standard,2366.8
+R309,Vancouver,Rotterdam,5310,23,2,Alternative,2088.91
+R310,Melbourne,Dubai,7270,22,1,Standard,2372.69
+R311,Sydney,Barcelona,11640,36,1,Standard,2558.9
+R312,Santos,Dubai,8840,28,2,Alternative,2633.25
+R313,Sydney,Busan,5420,25,3,Alternative,2064.99
+R314,Hamburg,Kochi,5910,20,2,Alternative,2171.35
+R315,Piraeus,Hamburg,1510,11,2,Alternative,1815.71
+R316,Melbourne,Bangkok,5420,16,1,Standard,1708.0
+R317,Los Angeles,London,6220,18,0,Standard,1835.49
+R318,Jeddah,Visakhapatnam,3250,13,3,Alternative,1639.65
+R319,New York,Hong Kong,8320,28,1,Alternative,2306.12
+R320,Rotterdam,Dubai,3960,11,0,Alternative,1548.3
+R321,Kolkata,Valencia,6170,23,1,Alternative,1924.19
+R322,Seattle,Tokyo,5260,18,1,Standard,1716.78
+R323,Melbourne,Istanbul,9500,33,2,Alternative,2789.62
+R324,Istanbul,Santos,7990,28,1,Alternative,2015.17
+R325,Dubai,Kochi,1850,9,1,Alternative,1566.53
+R326,Durban,Istanbul,5540,18,1,Standard,1974.9
+R327,Singapore,Kolkata,1950,9,3,Alternative,1959.86
+R328,Colombo,Dubai,2380,11,2,Alternative,1585.73
+R329,Singapore,Genoa,7250,26,2,Alternative,2368.47
+R330,Bangkok,Genoa,5720,18,1,Standard,1948.83
+R331,Los Angeles,Hamburg,5990,22,2,Alternative,2032.31
+R332,Colombo,London,5410,18,1,Standard,2229.62
+R333,Durban,Auckland,8480,27,1,Alternative,2342.57
+R334,Le Havre,Dubai,4190,17,3,Alternative,2154.38
+R335,Jeddah,Singapore,5410,19,1,Standard,1781.88
+R336,Felixstowe,Los Angeles,5850,21,2,Alternative,1979.8
+R337,Antwerp,Suez,2380,9,2,Alternative,1745.66
+R338,Genoa,Kolkata,5410,21,1,Standard,1676.14
+R339,Seattle,Manila,7460,23,1,Standard,1873.44
+R340,Vancouver,Genoa,6340,20,1,Standard,2206.3
+R341,New York,Durban,9270,29,0,Alternative,2070.37
+R342,Felixstowe,Busan,6160,20,1,Standard,1910.46
+R343,Antwerp,Le Havre,360,7,2,Alternative,1497.42
+R344,Kochi,Cape Town,6120,21,1,Standard,2087.51
+R345,Kuala Lumpur,Melbourne,4790,19,2,Alternative,1888.53
+R346,Jakarta,Dubai,4840,17,2,Alternative,1590.8
+R347,Tokyo,Kochi,4370,16,1,Standard,1979.87
+R348,Jakarta,Hong Kong,2290,10,2,Alternative,1686.83
+R349,Suez,Kolkata,3730,15,2,Alternative,1963.1
+R350,Kochi,Istanbul,4080,20,2,Alternative,1714.57
+R351,Chennai,Piraeus,3910,14,1,Standard,1610.44
+R352,Port Klang,Bangkok,920,4,1,Standard,1711.24
+R353,Rotterdam,Melbourne,12480,40,1,Alternative,2735.84
+R354,Manila,Bangkok,1690,6,0,Alternative,1520.82
+R355,Dubai,Melbourne,8340,23,1,Standard,1856.73
+R356,Istanbul,Le Havre,1870,5,0,Standard,1644.1
+R357,Sydney,Seattle,8510,28,1,Alternative,2496.18
+R358,Cape Town,Shanghai,9890,29,2,Alternative,2549.64
+R359,Durban,Valencia,6440,24,1,Standard,1903.82
+R360,Sydney,Chennai,5850,20,1,Standard,1656.16
+R361,New York,Valencia,4070,14,1,Standard,1628.21
+R362,Auckland,Piraeus,11550,40,2,Alternative,3135.46
+R363,Manila,Kuala Lumpur,1860,6,0,Standard,1522.67
+R364,Auckland,London,12700,40,2,Alternative,3373.74
+R365,Le Havre,Manila,7020,25,2,Alternative,2111.92
+R366,Vancouver,Bangkok,8150,23,1,Standard,1846.75
+R367,Kochi,Genoa,5240,17,1,Standard,2030.57
+R368,Santos,Hong Kong,12890,39,1,Alternative,2757.8
+R369,London,Felixstowe,130,4,1,Alternative,1373.81
+R370,Bangkok,Port Klang,840,5,1,Standard,1603.46
+R371,Busan,Piraeus,6510,23,2,Alternative,2256.52
+R372,Le Havre,Visakhapatnam,5100,14,0,Standard,1478.15
+R373,Visakhapatnam,Port Klang,1800,6,1,Standard,1615.72
+R374,Singapore,Melbourne,3940,15,2,Alternative,2177.5
+R375,Dubai,Bangkok,3370,11,0,Alternative,1417.16
+R376,Bangkok,Le Havre,7200,22,1,Alternative,2335.79
+R377,Piraeus,Dubai,2070,7,1,Standard,1377.92
+R378,Hong Kong,Seattle,7380,25,2,Alternative,2117.82
+R379,Mumbai,London,4880,16,0,Alternative,1536.04
+R380,Hong Kong,Valencia,6590,20,2,Alternative,2357.95
+R381,New York,Visakhapatnam,9130,32,2,Alternative,2418.16
+R382,Manila,Sydney,4670,17,2,Alternative,2116.87
+R383,Tokyo,Auckland,5660,18,0,Standard,1643.56
+R384,Shanghai,Vancouver,6160,21,1,Standard,1935.59
+R385,Los Angeles,Tokyo,5790,18,2,Alternative,2157.25
+R386,Manila,Santos,11840,43,2,Alternative,2487.14
+R387,Shanghai,Cape Town,8250,29,2,Alternative,2632.15
+R388,Hamburg,Felixstowe,530,5,3,Alternative,1956.87
+R389,Piraeus,Port Klang,6700,22,2,Alternative,2309.76
+R390,Istanbul,Antwerp,1410,9,2,Alternative,1539.2
+R391,Auckland,Colombo,7750,25,2,Alternative,2120.19
+R392,Dubai,Mumbai,1590,5,0,Standard,1234.56
+R393,Genoa,Barcelona,510,4,1,Standard,1321.71
+R394,Vancouver,Kuala Lumpur,7900,23,1,Standard,1952.62
+R395,Kuala Lumpur,Tokyo,3390,11,0,Alternative,1352.15
+R396,Suez,Manila,6000,26,3,Alternative,2374.96
+R397,Cape Town,Sydney,7110,22,1,Standard,2130.0
+R398,Kolkata,Felixstowe,5940,16,0,Standard,1963.08
+R399,Genoa,Suez,1690,12,2,Alternative,1486.15
+R400,Kolkata,Busan,3260,15,2,Alternative,1773.83
+R401,Piraeus,Jeddah,1580,5,0,Standard,1102.23
+R402,Melbourne,Felixstowe,12990,46,2,Alternative,2766.45
+R403,Singapore,Shanghai,2500,9,1,Standard,1486.09
+R404,Visakhapatnam,Kuala Lumpur,1940,7,1,Standard,1643.31
+R405,Barcelona,Le Havre,790,5,2,Alternative,1850.98
+R406,Visakhapatnam,Piraeus,4340,12,0,Standard,1347.0
+R407,Busan,Jakarta,3610,14,1,Standard,1617.47
+R408,Piraeus,Cape Town,5100,20,1,Standard,1785.37
+R409,Felixstowe,Auckland,11140,37,2,Alternative,2822.5
+R410,Melbourne,Piraeus,10720,29,1,Standard,2311.85
+R411,Kochi,Melbourne,6730,24,1,Standard,1807.17
+R412,Auckland,Barcelona,14570,49,3,Alternative,2850.41
+R413,Port Klang,New York,10340,37,2,Alternative,2562.9
+R414,Hong Kong,Tokyo,2100,10,1,Standard,1450.68
+R415,Valencia,Melbourne,11170,39,3,Alternative,2754.91
+R416,Piraeus,Suez,950,5,1,Standard,1194.48
+R417,Shanghai,Hamburg,6150,22,2,Alternative,2023.68
+R418,Barcelona,Jeddah,3110,13,3,Alternative,1739.47
+R419,Seattle,Chennai,7970,24,1,Alternative,1996.74
+R420,Valencia,Mumbai,4710,16,1,Standard,2067.36
+R421,Tokyo,Melbourne,5210,21,1,Alternative,1601.59
+R422,Jeddah,Piraeus,1890,10,2,Alternative,1925.28
+R423,Sydney,Piraeus,11380,38,2,Alternative,2844.3
+R424,Rotterdam,Vancouver,5160,20,2,Alternative,2159.92
+R425,Suez,Vancouver,8160,27,2,Alternative,2268.7
+R426,Los Angeles,Istanbul,8390,32,2,Alternative,2081.0
+R427,Jakarta,Rotterdam,7380,20,0,Alternative,1794.23
+R428,Bangkok,Piraeus,5490,17,1,Standard,1856.25
+R429,Bangkok,Jakarta,1630,9,2,Alternative,1781.23
+R430,Auckland,Jakarta,5770,22,1,Alternative,1659.55
+R431,Durban,Busan,8420,30,2,Alternative,2575.35
+R432,Vancouver,Sydney,7670,26,1,Standard,2362.08
+R433,Melbourne,Hong Kong,5100,23,2,Alternative,2160.82
+R434,Santos,Istanbul,6950,21,1,Alternative,2028.28
+R435,Melbourne,Hamburg,12080,36,1,Alternative,2498.93
+R436,Le Havre,Los Angeles,6080,19,1,Standard,2033.48
+R437,Kolkata,Manila,2240,9,1,Alternative,1383.36
+R438,Port Klang,Manila,1680,8,2,Alternative,1416.4
+R439,Jakarta,Kuala Lumpur,920,5,2,Alternative,1578.4
+R440,Chennai,Kolkata,1020,6,1,Standard,1503.51
+R441,Colombo,Barcelona,5550,20,3,Alternative,2052.11
+R442,Kochi,Port Klang,2240,9,2,Alternative,1498.42
+R443,Istanbul,Shanghai,5300,16,0,Standard,1494.05
+R444,Tokyo,Port Klang,4150,14,2,Alternative,2010.4
+R445,London,Bangkok,6310,19,1,Alternative,2084.98
+R446,Auckland,Valencia,13060,36,1,Standard,2647.89
+R447,Auckland,Hong Kong,6510,21,1,Standard,1886.91
+R448,Mumbai,Jakarta,3550,15,3,Alternative,1955.72
+R449,Sydney,Dubai,7890,25,1,Standard,2594.56
+R450,Kuala Lumpur,Cape Town,7410,25,1,Standard,2345.58
+R451,Melbourne,Sydney,580,3,1,Alternative,1364.83
+R452,Dubai,Seattle,8960,27,1,Alternative,1913.3
+R453,Jakarta,Valencia,8000,28,2,Alternative,2100.75
+R454,Hong Kong,Suez,5540,22,2,Alternative,1801.8
+R455,Jakarta,New York,10060,30,1,Standard,2436.17
+R456,Valencia,Dubai,4140,17,2,Alternative,1673.0
+R457,Antwerp,Felixstowe,280,3,1,Standard,1258.52
+R458,Visakhapatnam,Jeddah,2950,11,1,Standard,1683.53
+R459,Melbourne,Kochi,5810,17,0,Alternative,1721.48
+R460,London,New York,3590,11,1,Standard,1539.61
+R461,Cape Town,Rotterdam,7120,25,3,Alternative,2503.3
+R462,Colombo,Singapore,1750,8,1,Alternative,1690.01
+R463,Valencia,Colombo,5460,21,2,Alternative,2124.67
+R464,Rotterdam,Piraeus,1540,6,1,Standard,1547.99
+R465,Kuala Lumpur,Suez,5610,24,3,Alternative,2357.9
+R466,Chennai,Kuala Lumpur,1870,9,2,Alternative,1776.21
+R467,Chennai,Tokyo,4700,16,3,Alternative,2013.45
+R468,Kolkata,Shanghai,2400,8,0,Standard,1422.45
+R469,Genoa,Singapore,7570,23,2,Alternative,1968.98
+R470,Le Havre,Istanbul,1650,6,1,Standard,1730.7
+R471,Seattle,Melbourne,10010,28,0,Standard,2143.31
+R472,Kuala Lumpur,Vancouver,8050,23,1,Alternative,1912.59
+R473,Chennai,Cape Town,5860,18,1,Standard,1769.13
+R474,Bangkok,Hong Kong,1290,4,0,Standard,1219.83
+R475,Colombo,New York,9250,37,3,Alternative,2298.51
+R476,Suez,London,2610,8,0,Standard,1309.15
+R477,Auckland,Kochi,8710,27,0,Standard,1864.94
+R478,Port Klang,Suez,6040,19,1,Standard,2109.51
+R479,Manila,Port Klang,1860,12,2,Alternative,1788.87
+R480,Barcelona,Felixstowe,880,3,0,Alternative,1347.64
+R481,Felixstowe,Visakhapatnam,5670,17,1,Standard,1899.91
+R482,Bangkok,Los Angeles,9320,37,3,Alternative,2446.23
+R483,Manila,Suez,5830,26,2,Alternative,2324.71
+R484,Genoa,Busan,7050,23,2,Alternative,2307.5
+R485,Jeddah,Colombo,3400,19,3,Alternative,1904.95
+R486,Piraeus,Kochi,4690,13,0,Alternative,1614.5
+R487,Tokyo,Singapore,3990,15,1,Standard,1700.96
+R488,Manila,Rotterdam,7690,22,1,Standard,2312.25
+R489,Santos,Colombo,9280,28,1,Standard,2571.07
+R490,Valencia,Antwerp,1040,10,3,Alternative,2098.22
+R491,Bangkok,Kuala Lumpur,930,7,3,Alternative,1491.54
+R492,Felixstowe,Istanbul,1870,9,1,Standard,1518.08
+R493,Mumbai,Kochi,760,6,1,Standard,1311.27
+R494,Hong Kong,Istanbul,6120,21,1,Standard,2085.55
+R495,Barcelona,Cape Town,5860,21,1,Standard,1672.89
+R496,Tokyo,Suez,6050,18,0,Standard,1989.8
+R497,Colombo,Durban,4640,16,2,Alternative,2026.98
+R498,Shanghai,Jeddah,5810,20,2,Alternative,2120.39
+R499,Colombo,Felixstowe,5530,19,3,Alternative,2135.45
+R500,Durban,Hong Kong,8050,28,2,Alternative,2425.4
+R501,Visakhapatnam,Barcelona,6090,22,1,Standard,1866.91
+R502,Le Havre,Piraeus,1790,11,2,Alternative,1831.87
+R503,Genoa,Sydney,10580,31,1,Alternative,2467.03
+R504,Los Angeles,Manila,8880,31,1,Standard,2271.16
+R505,Istanbul,Kochi,4100,17,2,Alternative,1476.05
+R506,Le Havre,Jakarta,8060,27,2,Alternative,2363.29
+R507,Tokyo,Jeddah,7330,23,1,Alternative,2050.56
+R508,Mumbai,Suez,3260,11,0,Alternative,1545.49
+R509,Mumbai,Manila,3980,12,0,Standard,1679.12
+R510,Visakhapatnam,Melbourne,5720,17,1,Standard,2252.12
+R511,Auckland,Bangkok,6130,19,2,Alternative,2430.81
+R512,Istanbul,Hong Kong,5380,16,1,Standard,1600.12
+R513,Singapore,Colombo,2220,11,2,Alternative,2071.15
+R514,Dubai,Valencia,3490,18,2,Alternative,1767.38
+R515,Melbourne,Rotterdam,12630,34,1,Alternative,2233.96
+R516,Busan,Mumbai,4430,16,1,Alternative,1968.02
+R517,Cape Town,Port Klang,6990,25,1,Standard,1926.87
+R518,Visakhapatnam,Los Angeles,10640,31,2,Alternative,2194.17
+R519,Rotterdam,New York,4000,14,1,Standard,1795.93
+R520,Colombo,Piraeus,5020,22,3,Alternative,2293.04
+R521,Santos,Kuala Lumpur,10440,32,1,Standard,2317.68
+R522,Kolkata,London,6150,20,1,Standard,1990.32
+R523,Visakhapatnam,Istanbul,3770,13,2,Alternative,1926.47
+R524,Istanbul,Colombo,4800,19,2,Alternative,2045.78
+R525,Singapore,Antwerp,6980,24,1,Standard,1822.73
+R526,Manila,Kochi,3270,12,1,Standard,1570.54
+R527,Genoa,Tokyo,6830,20,1,Standard,2040.04
+R528,Santos,Rotterdam,6940,27,2,Alternative,2234.42
+R529,Singapore,London,6790,25,1,Standard,2314.01
+R530,Barcelona,Kochi,6070,29,3,Alternative,2102.08
+R531,Singapore,Tokyo,3470,14,2,Alternative,1765.5
+R532,Piraeus,Bangkok,5060,18,1,Alternative,1879.24
+R533,Kolkata,Sydney,6690,22,2,Alternative,2292.63
+R534,Durban,Hamburg,6280,22,2,Alternative,2106.06
+R535,New York,Jakarta,11820,42,1,Alternative,2954.91
+R536,London,Genoa,800,6,1,Alternative,1465.85
+R537,Le Havre,Vancouver,5320,21,2,Alternative,1877.86
+R538,Port Klang,Melbourne,4990,16,1,Standard,1825.62
+R539,Shanghai,Piraeus,6100,18,1,Standard,1898.31
+R540,London,Visakhapatnam,5150,16,0,Alternative,2019.81
+R541,Los Angeles,Cape Town,12180,41,2,Alternative,3078.13
+R542,Busan,Melbourne,5590,20,2,Alternative,2231.68
+R543,Singapore,Felixstowe,7870,25,1,Standard,2355.13
+R544,Jakarta,Port Klang,970,5,1,Standard,1347.56
+R545,Piraeus,Kuala Lumpur,5900,23,1,Standard,1992.35
+R546,Vancouver,Auckland,7960,26,1,Standard,2123.71
+R547,Los Angeles,Vancouver,1340,4,0,Standard,1060.88
+R548,Dubai,Kolkata,2120,10,3,Alternative,2039.35
+R549,Jeddah,Port Klang,5180,21,1,Alternative,1967.99
+R550,Istanbul,Jeddah,1580,6,1,Alternative,1505.04
+R551,Tokyo,Manila,2190,9,1,Standard,1438.63
+R552,Tokyo,Istanbul,5680,16,0,Standard,1879.12
+R553,Jakarta,Santos,11710,36,0,Alternative,2114.93
+R554,Kuala Lumpur,Santos,12170,48,3,Alternative,2921.73
+R555,Seattle,Piraeus,7280,27,2,Alternative,2294.1
+R556,Shanghai,Le Havre,6650,31,3,Alternative,2227.3
+R557,London,Vancouver,4980,17,1,Standard,1669.92
+R558,Chennai,Santos,9580,30,1,Standard,2097.33
+R559,Durban,Los Angeles,10490,30,1,Standard,2367.01
+R560,Genoa,Melbourne,10590,30,0,Alternative,2384.92
+R561,Suez,Kuala Lumpur,5570,20,1,Standard,2110.08
+R562,Felixstowe,Manila,7400,27,1,Standard,2103.77
+R563,Durban,Singapore,6460,29,3,Alternative,2191.53
+R564,Mumbai,Seattle,7680,23,1,Standard,2299.91
+R565,Durban,Cape Town,1000,5,1,Standard,1186.87
+R566,Felixstowe,Melbourne,11650,43,2,Alternative,2987.19
+R567,Rotterdam,Durban,6230,21,2,Alternative,2080.32
+R568,Felixstowe,Hong Kong,6500,20,1,Alternative,2023.04
+R569,Jakarta,Durban,5800,21,1,Alternative,1788.73
+R570,Dubai,Chennai,2090,13,2,Alternative,1775.8
+R571,Hong Kong,Singapore,1890,16,3,Alternative,1856.2
+R572,Port Klang,Colombo,1790,8,2,Alternative,1690.92
+R573,Kochi,Busan,4110,16,1,Standard,1788.62
+R574,New York,Manila,9190,35,3,Alternative,2192.36
+R575,Colombo,Jeddah,3040,18,3,Alternative,1990.7
+R576,Kochi,Hamburg,5220,19,1,Alternative,2028.82
+R577,Auckland,Los Angeles,6650,21,2,Alternative,2257.34
+R578,Hamburg,Suez,2200,10,2,Alternative,1531.21
+R579,Le Havre,Rotterdam,450,8,2,Alternative,1580.84
+R580,Kolkata,Kochi,1390,4,0,Alternative,1552.3
+R581,New York,Melbourne,11410,36,1,Alternative,2409.91
+R582,Sydney,Los Angeles,9190,32,3,Alternative,2154.4
+R583,London,Los Angeles,5980,21,2,Alternative,2157.65
+R584,Jeddah,Kochi,2820,14,2,Alternative,1857.22
+R585,Kolkata,Port Klang,1920,9,2,Alternative,1765.51
+R586,Kochi,Los Angeles,9350,27,1,Standard,1973.47
+R587,Kuala Lumpur,Le Havre,7330,26,2,Alternative,2015.28
+R588,Tokyo,Seattle,5890,19,2,Alternative,2000.79
+R589,Visakhapatnam,Singapore,2340,10,2,Alternative,1786.32
+R590,Istanbul,Auckland,13040,39,1,Standard,2580.66
+R591,Singapore,Vancouver,7990,23,1,Standard,2070.15
+R592,Singapore,Hong Kong,2020,10,1,Standard,1331.39
+R593,Suez,Valencia,2140,8,1,Alternative,1372.81
+R594,Valencia,Durban,5930,16,0,Standard,1554.52
+R595,Shanghai,Istanbul,4950,24,3,Alternative,2028.74
+R596,Suez,Durban,4200,16,1,Alternative,1685.27
+R597,Port Klang,Mumbai,2840,17,3,Alternative,1841.43
+R598,Singapore,Auckland,6070,23,3,Alternative,2016.49
+R599,Santos,Le Havre,6850,21,1,Standard,1945.64
+R600,Los Angeles,Piraeus,8380,27,3,Alternative,2268.32

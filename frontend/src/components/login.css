@@ -1,0 +1,460 @@
+
+/* =========================================
+   MARITIME FREIGHT INTELLIGENCE
+   LOGIN & REGISTRATION PAGE
+   MIDNIGHT LAVENDER THEME
+   ========================================= */
+
+
+/* ---------- 1. MAIN PAGE LAYOUT ---------- */
+
+.auth-page {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #F4F1F9;
+  font-family: 'Inter', Arial, Helvetica, sans-serif;
+  color: #302B3D;
+}
+
+.auth-page * {
+  box-sizing: border-box;
+}
+
+
+/* ---------- 2. LEFT BRANDING SECTION ---------- */
+
+.auth-page .auth-brand {
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(
+      120deg,
+      rgba(15, 20, 48, 0.78),
+      rgba(38, 32, 70, 0.62)
+    ),
+    url("/bg.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #FFFFFF;
+  padding: 55px 9%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Branding content wrapper */
+
+.auth-page .brand-content {
+  width: 100%;
+  max-width: 540px;
+}
+
+/* Anchor logo */
+
+.auth-page .brand-logo {
+  font-size: 30px;
+  color: #B9A3FF;
+  margin-bottom: 28px;
+}
+
+/* Small tagline */
+
+.auth-page .brand-tagline {
+  color: #C7C9ED;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 16px;
+}
+
+/* Main company heading */
+
+.auth-page .auth-brand h1 {
+  color: #FFFFFF;
+  font-size: clamp(36px, 4vw, 54px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: 0.5px;
+  margin: 0;
+}
+
+/* Decorative line */
+
+.auth-page .brand-line {
+  width: 60px;
+  height: 4px;
+  background: #A78BFA;
+  border-radius: 5px;
+  margin: 25px 0;
+}
+
+/* Brand subheading */
+
+.auth-page .auth-brand h2 {
+  color: #FFFFFF;
+  font-size: 26px;
+  line-height: 1.45;
+  font-weight: 600;
+  margin: 0 0 14px;
+}
+
+/* Company description */
+
+.auth-page .brand-description {
+  max-width: 460px;
+  color: #E0E3F0;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* Feature list */
+
+.auth-page .brand-features {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.auth-page .brand-feature {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.auth-page .brand-feature span {
+  color: #B9A3FF;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  flex-shrink: 0;
+}
+
+.auth-page .brand-feature p {
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+
+
+/* ---------- 3. RIGHT LOGIN PANEL ---------- */
+
+.auth-page .auth-panel {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 35px;
+  background: #F4F1F9;
+}
+
+
+/* ---------- 4. LOGIN CARD ---------- */
+
+.auth-page .auth-card {
+  width: 100%;
+  max-width: 450px;
+  background: #FFFFFF;
+  padding: 38px;
+  border: 1px solid #E1D9ED;
+  border-radius: 16px;
+  box-shadow: 0 15px 45px rgba(48, 39, 71, 0.10);
+}
+
+
+/* ---------- 5. REGISTER AND LOGIN TABS ---------- */
+
+.auth-page .auth-tabs {
+  display: flex;
+  gap: 30px;
+  border-bottom: 1px solid #E1D9ED;
+  margin-bottom: 30px;
+}
+
+.auth-page .auth-tabs button {
+  width: auto;
+  padding: 12px 4px;
+  background: transparent;
+  color: #777087;
+  border: none;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.auth-page .auth-tabs button.active-tab {
+  color: #625080;
+  border-bottom-color: #8065B0;
+}
+
+.auth-page .auth-tabs button:hover {
+  color: #8065B0;
+}
+
+
+/* ---------- 6. LOGIN CARD HEADING ---------- */
+
+.auth-page .auth-card h2 {
+  color: #302747;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 9px;
+}
+
+.auth-page .auth-description {
+  color: #777087;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+
+/* ---------- 7. FORM STRUCTURE ---------- */
+
+.auth-page .auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.auth-page .auth-card label {
+  display: block;
+  color: #453B58;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 15px 0 8px;
+}
+
+
+/* ---------- 8. INPUT FIELDS ---------- */
+
+.auth-page .auth-card input,
+.auth-page .auth-card select {
+  display: block;
+  width: 100%;
+  height: 46px;
+  padding: 0 13px;
+  background: #FCFAFE;
+  color: #302B3D;
+  border: 1px solid #E1D9ED;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.auth-page .auth-card input::placeholder {
+  color: #A19AAD;
+}
+
+.auth-page .auth-card input:focus,
+.auth-page .auth-card select:focus {
+  border-color: #8065B0;
+  box-shadow: 0 0 0 3px rgba(128, 101, 176, 0.13);
+}
+
+
+/* ---------- 9. PASSWORD FIELD ---------- */
+
+.auth-page .auth-password {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.auth-page .auth-password input {
+  flex: 1;
+  min-width: 0;
+}
+
+.auth-page .auth-password .password-toggle {
+  width: 65px;
+  height: 46px;
+  padding: 0;
+  flex-shrink: 0;
+  background: #EEE8F7;
+  color: #302747;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.auth-page .auth-password .password-toggle:hover {
+  background: #DED3EE;
+}
+
+
+/* ---------- 10. MAIN SUBMIT BUTTON ---------- */
+
+.auth-page .auth-card .auth-submit {
+  width: 100%;
+  height: 48px;
+  margin-top: 25px;
+  padding: 0 15px;
+  background: #625080;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.auth-page .auth-card .auth-submit:hover {
+  background: #493B65;
+}
+
+.auth-page .auth-card .auth-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* ---------- 11. LOGIN / REGISTER SWITCH ---------- */
+
+.auth-page .auth-switch {
+  text-align: center;
+  color: #777087;
+  font-size: 13px;
+  margin-top: 24px;
+}
+
+.auth-page .auth-switch button {
+  width: auto;
+  padding: 0;
+  background: transparent;
+  color: #625080;
+  border: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-page .auth-switch button:hover {
+  color: #302747;
+}
+
+
+/* ---------- 12. SUCCESS AND ERROR MESSAGES ---------- */
+
+.auth-page .auth-success,
+.auth-page .auth-error {
+  padding: 11px;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 15px;
+}
+
+.auth-page .auth-success {
+  color: #28734F;
+  background: #E9F5EE;
+  border: 1px solid #CDE8D8;
+}
+
+.auth-page .auth-error {
+  color: #B91C1C;
+  background: #FEECEC;
+  border: 1px solid #F5CACA;
+}
+
+
+/* ---------- 13. FOOTER ---------- */
+
+.auth-page .auth-footer {
+  text-align: center;
+  color: #898198;
+  font-size: 12px;
+  margin-top: 28px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+
+/* ---------- TABLET ---------- */
+
+@media (max-width: 850px) {
+
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-page .auth-brand {
+    min-height: auto;
+    padding: 45px 30px;
+  }
+
+  .auth-page .brand-content {
+    max-width: 600px;
+  }
+
+  .auth-page .auth-brand h1 {
+    font-size: 38px;
+  }
+
+  .auth-page .auth-brand h2 {
+    font-size: 23px;
+  }
+
+  .auth-page .auth-panel {
+    min-height: auto;
+    padding: 30px 18px;
+  }
+
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 480px) {
+
+  .auth-page .auth-card {
+    padding: 24px 20px;
+  }
+
+  .auth-page .auth-brand {
+    padding: 35px 22px;
+  }
+
+  .auth-page .auth-brand h1 {
+    font-size: 32px;
+  }
+
+  .auth-page .auth-brand h2 {
+    font-size: 21px;
+  }
+
+  .auth-page .auth-card h2 {
+    font-size: 22px;
+  }
+
+  .auth-page .brand-description {
+    font-size: 13px;
+  }
+
+}
